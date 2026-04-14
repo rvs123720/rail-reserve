@@ -7,3 +7,4 @@ coverage
 client/dist
 server/coverage
 npm-debug.log*
+*.log
